@@ -1,0 +1,9 @@
+package com.example.myapplication.ui.screens.authentication.login
+
+import androidx.lifecycle.ViewModel
+
+class LoginViewModel : ViewModel() {
+//     state
+//     init
+//     methods
+}
